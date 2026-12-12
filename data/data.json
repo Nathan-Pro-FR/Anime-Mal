@@ -197,7 +197,7 @@
             "name": "School"
           }
         ],
-        "mean": 8.45,
+        "mean": 8.44,
         "average_episode_duration": 1442,
         "media_type": "tv",
         "start_season": {
@@ -262,8 +262,8 @@
         "id": 62896,
         "title": "Chou Kaguya-hime!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1951/160671.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1951/160671l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1951/160671.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1951/160671l.webp"
         },
         "num_episodes": 1,
         "genres": [
